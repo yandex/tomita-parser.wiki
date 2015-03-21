@@ -7,6 +7,7 @@ DeclinableNoun -> Noun<GU=~[nom,gen,dat,acc,ins,abl]>;
 `
 
 Только неизменяемые:
+
 `
 IndeclinableNoun -> Noun<GU=[nom,gen,dat,acc,ins,abl]>;
 `
